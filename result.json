@@ -4,7 +4,7 @@
     ],
     "at.yawk.lz4:lz4-java": [
         "1.10.1",
-        "1.12.1",
+        "1.12.1-mojang",
         "1.8.1"
     ],
     "ca.weblite:java-objc-bridge": [
@@ -169,30 +169,35 @@
         "1.0.29",
         "1.0.36",
         "1.0.37",
-        "1.14.38"
+        "1.14.38",
+        "1.14.42"
     ],
     "com.mojang:jtracy@natives-linux": [
         "1.0.29",
         "1.0.36",
         "1.0.37",
-        "1.14.38"
+        "1.14.38",
+        "1.14.42"
     ],
     "com.mojang:jtracy@natives-macos": [
         "1.0.29",
         "1.0.36",
         "1.0.37",
-        "1.14.38"
+        "1.14.38",
+        "1.14.42"
     ],
     "com.mojang:jtracy@natives-macos-arm64": [
         "1.0.36",
         "1.0.37",
-        "1.14.38"
+        "1.14.38",
+        "1.14.42"
     ],
     "com.mojang:jtracy@natives-windows": [
         "1.0.29",
         "1.0.36",
         "1.0.37",
-        "1.14.38"
+        "1.14.38",
+        "1.14.42"
     ],
     "com.mojang:logging": [
         "1.0.0",
@@ -481,7 +486,7 @@
         "5.14.0",
         "5.15.0",
         "5.17.0",
-        "5.19.1",
+        "5.19.1-mojang",
         "5.8.0",
         "5.9.0"
     ],
@@ -492,7 +497,7 @@
         "5.14.0",
         "5.15.0",
         "5.17.0",
-        "5.19.1",
+        "5.19.1-mojang",
         "5.8.0",
         "5.9.0"
     ],
@@ -642,7 +647,8 @@
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-freetype": [
         "3.3.3",
@@ -733,42 +739,48 @@
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-jemalloc@natives-linux": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-jemalloc@natives-macos": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-jemalloc@natives-macos-arm64": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-jemalloc@natives-windows": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-jemalloc@natives-windows-arm64": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-jemalloc@natives-windows-x86": [
         "3.3.1",
@@ -784,42 +796,48 @@
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-openal@natives-linux": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-openal@natives-macos": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-openal@natives-macos-arm64": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-openal@natives-windows": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-openal@natives-windows-arm64": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-openal@natives-windows-x86": [
         "3.3.1",
@@ -835,42 +853,48 @@
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-opengl@natives-linux": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-opengl@natives-macos": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-opengl@natives-macos-arm64": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-opengl@natives-windows": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-opengl@natives-windows-arm64": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-opengl@natives-windows-x86": [
         "3.3.1",
@@ -879,73 +903,91 @@
         "3.4.1"
     ],
     "org.lwjgl:lwjgl-sdl": [
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-sdl@natives-linux": [
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-sdl@natives-macos": [
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-sdl@natives-macos-arm64": [
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-sdl@natives-windows": [
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-sdl@natives-windows-arm64": [
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-shaderc": [
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-shaderc@natives-linux": [
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-shaderc@natives-macos": [
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-shaderc@natives-macos-arm64": [
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-shaderc@natives-windows": [
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-shaderc@natives-windows-arm64": [
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-shaderc@natives-windows-x86": [
         "3.4.1"
     ],
     "org.lwjgl:lwjgl-spvc": [
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-spvc@natives-linux": [
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-spvc@natives-macos": [
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-spvc@natives-macos-arm64": [
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-spvc@natives-windows": [
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-spvc@natives-windows-arm64": [
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-spvc@natives-windows-x86": [
         "3.4.1"
@@ -958,42 +1000,48 @@
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-stb@natives-linux": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-stb@natives-macos": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-stb@natives-macos-arm64": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-stb@natives-windows": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-stb@natives-windows-arm64": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-stb@natives-windows-x86": [
         "3.3.1",
@@ -1047,77 +1095,91 @@
     ],
     "org.lwjgl:lwjgl-vma": [
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-vma@natives-linux": [
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-vma@natives-macos": [
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-vma@natives-macos-arm64": [
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-vma@natives-windows": [
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-vma@natives-windows-arm64": [
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-vma@natives-windows-x86": [
         "3.4.1"
     ],
     "org.lwjgl:lwjgl-vulkan": [
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-vulkan@natives-macos": [
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl-vulkan@natives-macos-arm64": [
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl@natives-linux": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl@natives-macos": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl@natives-macos-arm64": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl@natives-windows": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl@natives-windows-arm64": [
         "3.3.1",
         "3.3.2",
         "3.3.3",
         "3.4.1",
-        "3.4.3"
+        "3.4.3",
+        "3.4.3-mojang"
     ],
     "org.lwjgl:lwjgl@natives-windows-x86": [
         "3.3.1",
