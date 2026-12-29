@@ -928,33 +928,27 @@
     ],
     "org.lwjgl:lwjgl-shaderc": [
         "3.4.1",
-        "3.4.3",
-        "3.4.3-mojang"
+        "3.4.3-mojang-2026.5-rc1"
     ],
     "org.lwjgl:lwjgl-shaderc@natives-linux": [
         "3.4.1",
-        "3.4.3",
-        "3.4.3-mojang"
+        "3.4.3-mojang-2026.5-rc1"
     ],
     "org.lwjgl:lwjgl-shaderc@natives-macos": [
         "3.4.1",
-        "3.4.3",
-        "3.4.3-mojang"
+        "3.4.3-mojang-2026.5-rc1"
     ],
     "org.lwjgl:lwjgl-shaderc@natives-macos-arm64": [
         "3.4.1",
-        "3.4.3",
-        "3.4.3-mojang"
+        "3.4.3-mojang-2026.5-rc1"
     ],
     "org.lwjgl:lwjgl-shaderc@natives-windows": [
         "3.4.1",
-        "3.4.3",
-        "3.4.3-mojang"
+        "3.4.3-mojang-2026.5-rc1"
     ],
     "org.lwjgl:lwjgl-shaderc@natives-windows-arm64": [
         "3.4.1",
-        "3.4.3",
-        "3.4.3-mojang"
+        "3.4.3-mojang-2026.5-rc1"
     ],
     "org.lwjgl:lwjgl-shaderc@natives-windows-x86": [
         "3.4.1"
